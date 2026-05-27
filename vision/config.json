@@ -1,0 +1,14 @@
+{
+  "camera_source": 1,
+  "arduino_host": "192.168.1.50",
+  "frame_width": 1280,
+  "frame_height": 720,
+  "warmup_frames": 60,
+  "send_interval_seconds": 0.4,
+  "pixel_delta_threshold": 35,
+  "zones": {
+    "car_entry": { "x": 40, "y": 260, "w": 260, "h": 180, "ratio_threshold": 0.045 },
+    "square_1": { "x": 390, "y": 250, "w": 150, "h": 150, "ratio_threshold": 0.08 },
+    "square_2": { "x": 610, "y": 250, "w": 150, "h": 150, "ratio_threshold": 0.08 }
+  }
+}
